@@ -1,6 +1,5 @@
-import React from 'react';
-import ProposalDetailPanel from '../../src/components/ProposalDetailPanel';
 import { useRouter } from 'next/router';
+import ProposalDetailPanel from '../../components/ProposalDetailPanel';
 
 export default function ProposalDetailPage() {
   const router = useRouter();

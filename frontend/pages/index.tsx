@@ -1,5 +1,5 @@
-import React from 'react';
-import Dashboard from '../src/components/Dashboard';
+import { useEffect, useState } from 'react';
+import Dashboard from '../components/Dashboard';
 
 export default function Home() {
   return <Dashboard />;

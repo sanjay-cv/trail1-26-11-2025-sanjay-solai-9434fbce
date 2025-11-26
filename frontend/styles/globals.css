@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f8f9fa; }
+table { border-collapse: collapse; width: 100%; margin-bottom: 24px; }
+th, td { border: 1px solid #ddd; padding: 8px; }
+th { background: #f1f1f1; }
+button { margin: 4px; padding: 8px 12px; }

@@ -1,6 +1,5 @@
-import React from 'react';
-import OpportunityDetailPanel from '../../src/components/OpportunityDetailPanel';
 import { useRouter } from 'next/router';
+import OpportunityDetailPanel from '../../components/OpportunityDetailPanel';
 
 export default function OpportunityDetailPage() {
   const router = useRouter();

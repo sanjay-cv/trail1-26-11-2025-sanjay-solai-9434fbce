@@ -1,13 +1,15 @@
-venv/
+# Python
 __pycache__/
-.env
-.env.*
 *.pyc
-*.pyo
-*.sqlite3
-.idea/
-.DS_Store
+venv/
+.env
+
+# Node
 node_modules/
-frontend/.next/
-frontend/.env*
-db/*.db
+.next/
+.env.local
+
+# Misc
+.DS_Store
+*.sqlite3
+coverage/

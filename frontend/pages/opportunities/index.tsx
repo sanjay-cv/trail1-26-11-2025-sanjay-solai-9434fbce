@@ -1,6 +1,4 @@
-import React from 'react';
-import OpportunitiesTable from '../../src/components/OpportunitiesTable';
-
+import OpportunitiesTable from '../../components/OpportunitiesTable';
 export default function OpportunitiesPage() {
   return <OpportunitiesTable />;
 }

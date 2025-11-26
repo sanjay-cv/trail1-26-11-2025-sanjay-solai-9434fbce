@@ -1,6 +1,5 @@
-import React from 'react';
-import LeadDetailPanel from '../../src/components/LeadDetailPanel';
 import { useRouter } from 'next/router';
+import LeadDetailPanel from '../../components/LeadDetailPanel';
 
 export default function LeadDetailPage() {
   const router = useRouter();
